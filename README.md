@@ -22,7 +22,6 @@ java -cp . aff.Affichage
 ## 📁 Structure du projet
 
 - **aff/** : contient les classes responsables de l'affichage  
-- **logic/** : contient la logique du jeu (selon ton organisation)  
 - Fichiers `.java` compilables directement  
 
 ## 📌 Prérequis
